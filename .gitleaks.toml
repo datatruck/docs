@@ -4,7 +4,7 @@ useDefault = true
 # Catches "Token <hex>" in any code sample, not only in curl commands.
 [[rules]]
 id = "datatruck-api-token"
-description = "Datatruck API token in an Authorization header"
+description = "Datatruck API token after the word Token"
 regex = '''(?i)\btoken\s+([0-9a-f]{32,})'''
 keywords = ["token"]
 
