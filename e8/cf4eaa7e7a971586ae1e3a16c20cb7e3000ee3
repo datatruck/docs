@@ -1,0 +1,19 @@
+.gitleaks.toml
+  s_56da446800ae76::t_58e9c49fea4980 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e8cf4eaa7e7a971586ae1e3a16c20cb7e3000ee3",
+  "prompts": {},
+  "sessions": {
+    "s_56da446800ae76": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e244c363-3fdf-4b6c-9d4b-8f592a676594",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mashrabjon Abdiyev <mashrab@datatruck.io>"
+    }
+  }
+}
