@@ -1,0 +1,19 @@
+api-reference/openapi.json
+  s_7539bcc92717d7::t_2ab82a0f450f88 368
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d48c3c818f15e98e170cc9700722779523524ef8",
+  "prompts": {},
+  "sessions": {
+    "s_7539bcc92717d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f0344d68-d7d5-4b26-8b17-e1d5f1cb154b",
+        "model": "unknown"
+      },
+      "human_author": "Mashrabjon Abdiyev <mashrab@datatruck.io>"
+    }
+  }
+}
