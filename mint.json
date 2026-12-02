@@ -49,10 +49,12 @@
     "linkedin": "https://www.linkedin.com/company/datatruck"
   },
   "api": {
-    "baseUrl": "https://sardor.datatruck.io/api/v1/openapi/",
     "auth": {
       "method": "key",
       "name": "Authorization"
+    },
+    "playground": {
+      "mode": "simple"
     }
   }
   
