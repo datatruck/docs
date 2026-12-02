@@ -1,0 +1,19 @@
+mint.json
+  s_7539bcc92717d7::t_8090b61866a382 55-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c38b8f4e61daf59542b01d27762135de7e40bd7",
+  "prompts": {},
+  "sessions": {
+    "s_7539bcc92717d7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f0344d68-d7d5-4b26-8b17-e1d5f1cb154b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Mashrabjon Abdiyev <mashrab@datatruck.io>"
+    }
+  }
+}
