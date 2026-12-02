@@ -365,7 +365,7 @@
             }
           },
           "400": {
-            "description": "`start_date` or `end_date` is missing."
+            "description": "`start_date` or `end_date` is missing, is not `YYYY-MM-DD`, or is `9999-12-31`."
           }
         }
       }
